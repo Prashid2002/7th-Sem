@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepoAnalyst</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>RepoAnalyst 🤖</h1>
+            <p>Start interviewing your codebases.</p>
+        </header>
+
+        <section class="ingestion-section">
+            <form id="repo-form">
+                <input type="text" id="repo-url" placeholder="Paste a public GitHub repo URL..." required>
+                <button type="submit" id="ingest-button">Analyze Repo</button>
+            </form>
+            <div id="status-bar">
+                Enter a repository URL to begin.
+            </div>
+        </section>
+
+        <section id="chat-container" class="hidden">
+            <div id="message-list">
+                </div>
+            <form id="chat-form">
+                <input type="text" id="chat-input" placeholder="Ask a question about the code..." disabled>
+                <button type="submit" id="send-button" disabled>Send</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
